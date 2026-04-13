@@ -11,7 +11,9 @@
         </div>
         <div class="col-md-6">
             <h2>Connexion</h2>
-            <form>
+
+            <!-- for;ulqire de connexion -->
+            <form role='connexion'>
                 <div class="form-group mb-4">
                     <label for="email" class="form-label">Email</label>
                     <input type="email" class="form-control">
@@ -28,112 +30,114 @@
         </div>
     </div>
 </div>
-   <!-- section des articles -->
-    <section class="bg-light container-fluid py-5">
 
-        <section class="container">
-             <div class="d-flex justify-content-between">
-                <div>
-                    <h2>Nos articles</h2>
-                    <p>Retrouvez ici les derniers articles publiés sur notre blog.</p>
-                </div>
-                <a href="" class='nav-link text-secondary'>+ Ajouter Articles</a>
+<!-- section des articles -->
+<section class="bg-light container-fluid py-5">
+
+    <section class="container">
+        <!-- petit description avec l'affichage des articles -->
+        <div class="d-flex justify-content-between">
+            <div>
+                <h2>Nos articles</h2>
+                <p>Retrouvez ici les derniers articles publiés sur notre blog.</p>
             </div>
+            <a href="" class='nav-link text-secondary'>+ Ajouter Articles</a>
+        </div>
 
-            <div class="g-5">
-                <!-- blog des cartes -->
-                <div class="row g-4 flex-wrap">
+        <div class="g-5">
+            <!-- blog des cartes -->
+            <div class="row g-4 flex-wrap">
 
-                    <!-- Card 1 -->
-                    <div class="col-md-4">
-                        <div class="card h-100 shadow-sm">
-                            <img src="" class="card-img-top" alt="article" >
-                            <div class="card-body">
-                                <h5 class="card-title">Titre de l'article</h5>
-                                <p class="card-text">
-                                    Petit résumé de l'article pour donner envie de lire la suite.
-                                </p>
-                                <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 2 -->
-                    <div class="col-md-4">
-                        <div class="card h-100 shadow-sm">
-                            <img src="" class="card-img-top" alt="article">
-                            <div class="card-body">
-                                <h5 class="card-title">Titre de l'article</h5>
-                                <p class="card-text">
-                                    Petit résumé de l’article pour donner envie de lire la suite.
-                                </p>
-                                <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 3 -->
-                    <div class="col-md-4">
-                        <div class="card h-100 shadow-sm">
-                            <img src="" class="card-img-top" alt="article">
-                            <div class="card-body">
-                                <h5 class="card-title">Titre de l'article</h5>
-                                <p class="card-text">
-                                    Petit résumé de l’article pour donner envie de lire la suite.
-                                </p>
-                                <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
-                            </div>
+                <!-- Card 1 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="" class="card-img-top" alt="article" >
+                        <div class="card-body">
+                            <h5 class="card-title">Titre de l'article</h5>
+                            <p class="card-text">
+                                Petit résumé de l'article pour donner envie de lire la suite.
+                            </p>
+                            <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
                         </div>
                     </div>
                 </div>
 
-                <div class="row g-4 mt-2">
-
-                    <!-- Card 1 -->
-                    <div class="col-md-4">
-                        <div class="card h-100 shadow-sm">
-                            <img src="" class="card-img-top" alt="article">
-                            <div class="card-body">
-                                <h5 class="card-title">Titre de l'article</h5>
-                                <p class="card-text">
-                                    Petit résumé de l’article pour donner envie de lire la suite.
-                                </p>
-                                <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
-                            </div>
+                <!-- Card 2 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="" class="card-img-top" alt="article">
+                        <div class="card-body">
+                            <h5 class="card-title">Titre de l'article</h5>
+                            <p class="card-text">
+                                Petit résumé de l’article pour donner envie de lire la suite.
+                            </p>
+                            <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
                         </div>
                     </div>
+                </div>
 
-                    <!-- Card 2 -->
-                    <div class="col-md-4">
-                        <div class="card h-100 shadow-sm">
-                            <img src="" class="card-img-top" alt="article">
-                            <div class="card-body">
-                                <h5 class="card-title">Titre de l'article</h5>
-                                <p class="card-text">
-                                    Petit résumé de l’article pour donner envie de lire la suite.
-                                </p>
-                                <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Card 3 -->
-                    <div class="col-md-4">
-                        <div class="card h-100 shadow-sm">
-                            <img src="" class="card-img-top" alt="article">
-                            <div class="card-body">
-                                <h5 class="card-title">Titre de l'article</h5>
-                                <p class="card-text">
-                                    Petit résumé de l’article pour donner envie de lire la suite.
-                                </p>
-                                <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
-                            </div>
+                <!-- Card 3 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="" class="card-img-top" alt="article">
+                        <div class="card-body">
+                            <h5 class="card-title">Titre de l'article</h5>
+                            <p class="card-text">
+                                Petit résumé de l’article pour donner envie de lire la suite.
+                            </p>
+                            <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
                         </div>
                     </div>
                 </div>
             </div>
-        </section>
+
+            <div class="row g-4 mt-2">
+
+                <!-- Card 4 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="" class="card-img-top" alt="article">
+                        <div class="card-body">
+                            <h5 class="card-title">Titre de l'article</h5>
+                            <p class="card-text">
+                                Petit résumé de l’article pour donner envie de lire la suite.
+                            </p>
+                            <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="" class="card-img-top" alt="article">
+                        <div class="card-body">
+                            <h5 class="card-title">Titre de l'article</h5>
+                            <p class="card-text">
+                                Petit résumé de l’article pour donner envie de lire la suite.
+                            </p>
+                            <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="col-md-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="" class="card-img-top" alt="article">
+                        <div class="card-body">
+                            <h5 class="card-title">Titre de l'article</h5>
+                            <p class="card-text">
+                                Petit résumé de l’article pour donner envie de lire la suite.
+                            </p>
+                            <a href="#" class="btn btn-dark btn-sm">Lire plus</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
+</section>
 
 
 

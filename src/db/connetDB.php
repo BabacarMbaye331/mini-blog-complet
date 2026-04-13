@@ -1,4 +1,5 @@
 <?php 
+// src/db/connectDB.php
 
 function connexionDB() {
     $mydb = 'mini_blog';
